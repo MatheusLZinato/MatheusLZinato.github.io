@@ -241,3 +241,44 @@ article a {
   margin-top: auto;
   font-weight: 600;
 }
+
+/* Visual sem caixas, com mais destaque para os textos */
+article,
+.bloco,
+article:hover,
+.bloco:hover {
+  background: none;
+  border: 0;
+  box-shadow: none;
+  translate: none;
+  padding: 20px 10px;
+}
+article li {
+  background: none;
+  padding: 0;
+}
+header p {
+  font-size: clamp(1.1rem, 2.5vw, 1.3rem);
+  max-width: 800px;
+}
+header .cargo {
+  font-size: clamp(1.5rem, 4.5vw, 2.2rem);
+}
+section > h2 {
+  font-size: clamp(2.6rem, 8vw, 4.2rem);
+  margin-bottom: 44px;
+}
+article h3 {
+  font-size: clamp(1.8rem, 5vw, 2.5rem);
+}
+.bloco h3 {
+  font-size: 1.6rem;
+}
+.sub {
+  font-size: 1.35rem;
+}
+.bloco p,
+.bloco li,
+section > ul li {
+  font-size: 1.2rem;
+}

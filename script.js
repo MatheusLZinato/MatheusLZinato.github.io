@@ -41,7 +41,11 @@ function separarPalavras(elemento) {
     const texto = document.createElement('span');
     mascara.className = 'w';
     texto.textContent = palavra;
-    texto.style.setProperty('--d', Math.min(i * 50, 900) + 'ms');
+    // o texto de apresentação é longo, então anima palavra por palavra, sem limite de atraso
+    const intro = elemento.matches('header p:not(.cargo)');
+    const atraso = intro ? 300 + i * 55 : Math.min(i * 50, 900);
+    texto.style.setProperty('--d', atraso + 'ms');
+    if (intro) texto.style.transitionDuration = '1.2s';
     mascara.append(texto);
     elemento.append(mascara, ' ');
   });
