@@ -1,2 +1,2 @@
-# -MatheusLZinato-.github.io
+# MatheusLZinato.github.io
 Currículo_Dev_MatheusLZinato
